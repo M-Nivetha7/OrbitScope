@@ -83,7 +83,6 @@ OrbitScope
 │
 ├── orbit_visualization.py
 ├── README.md
-└── requirements.txt
 ```
 
 ---
